@@ -1,0 +1,42 @@
+plugins {
+    id "com.android.application"
+    // START: FlutterFire Configuration
+    id 'com.google.gms.google-services'  // For Firebase integration
+    // END: FlutterFire Configuration
+    id "kotlin-android"  // Kotlin plugin
+    id "dev.flutter.flutter-gradle-plugin"  // Flutter plugin
+}
+
+android {
+    namespace = "com.example.snipscholar"
+    compileSdk = 35  // Use the correct compileSdk version (you can keep this as per your project)
+    ndkVersion = flutter.ndkVersion  // Ensure it's set correctly for Flutter
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_1_8
+        targetCompatibility = JavaVersion.VERSION_1_8
+    }
+
+    kotlinOptions {
+        jvmTarget = JavaVersion.VERSION_1_8
+    }
+
+    defaultConfig {
+        applicationId = "com.example.snipscholar"  // Your app ID
+        minSdk = 23  // Minimum SDK version
+        targetSdk = 35  // Target SDK version
+        versionCode = flutter.versionCode  // Use the Flutter version code
+        versionName = flutter.versionName  // Use the Flutter version name
+    }
+
+    buildTypes {
+        release {
+            signingConfig = signingConfigs.debug  // Signing config for release build
+        }
+    }
+}
+
+flutter {
+    source = "../.."  // Path to the Flutter source
+}
+
