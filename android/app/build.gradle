@@ -23,7 +23,7 @@ android {
 
     defaultConfig {
         applicationId = "com.example.snipscholar"  // Your app ID
-        minSdk = 23  // Minimum SDK version
+        minSdkVersion = flutter.minSdkVersion  // Minimum SDK version
         targetSdk = 35  // Target SDK version
         versionCode = flutter.versionCode  // Use the Flutter version code
         versionName = flutter.versionName  // Use the Flutter version name

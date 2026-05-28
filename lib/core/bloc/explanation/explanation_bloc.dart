@@ -14,7 +14,7 @@ class ExplanationBloc extends Bloc<ExplanationEvent, ExplanationState> {
 
     try {
       final response = await http.post(
-        Uri.parse("http://137.184.226.99:5000/explain"),
+        Uri.parse("http://159.65.217.138:5000/explain"),
         headers: {
           "Content-Type": "application/json",
           "User-Agent": "FlutterApp/1.0"

@@ -130,7 +130,7 @@ class AboutUsScreen extends StatelessWidget {
                     const SizedBox(width: 24),
                   if (MediaQuery.of(context).size.width >= 800)
                     Expanded(
-                      child: Image.asset('assets/png/mission.png', fit: BoxFit.cover)
+                      child: Image.asset('images/sc3.jpg', fit: BoxFit.cover)
                           .animate().scale(begin:const Offset(0.8, 0.8)).fadeIn(delay: 700.ms),
                     ),
                 ],
